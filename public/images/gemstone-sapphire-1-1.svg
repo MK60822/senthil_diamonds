@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="sapphire" cx="50%" cy="45%" r="36%">
+      <stop offset="0%" stop-color="#f4f7fb" />
+      <stop offset="25%" stop-color="#6d8ec5" />
+      <stop offset="100%" stop-color="#102a56" />
+    </radialGradient>
+    <linearGradient id="spark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#fff" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="900" rx="90" fill="#f8f7f4" />
+  <rect x="42" y="42" width="816" height="816" rx="72" fill="rgba(255,255,255,0.66)" />
+  <path d="M320 330 C390 220 560 220 640 330 C700 420 690 540 620 620 C560 670 420 700 330 660 C240 620 220 500 320 330 Z" fill="url(#sapphire)" />
+  <path d="M420 290 C480 230 540 230 600 290 C640 340 640 400 600 450 C540 500 480 500 420 450 C380 400 380 340 420 290 Z" fill="#ffffff20" />
+  <circle cx="430" cy="520" r="136" fill="#ffffff12" />
+  <circle cx="600" cy="310" r="18" fill="#ffffffd8" opacity="0.88" />
+  <circle cx="360" cy="580" r="14" fill="#ffffffd8" opacity="0.8" />
+  <path d="M210 750 Q450 840 710 770" stroke="#d2b386" stroke-width="26" fill="none" opacity="0.15" />
+</svg>

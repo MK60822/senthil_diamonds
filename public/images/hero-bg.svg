@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#f9f2eb"/>
+  <ellipse cx="600" cy="450" rx="520" ry="320" fill="url(#paint0_radial)" opacity="0.78"/>
+  <path d="M180 560C260 460 440 410 560 490C680 570 820 460 940 380" stroke="#b08d5f" stroke-width="28" stroke-linecap="round"/>
+  <circle cx="460" cy="270" r="96" fill="#fff3e2"/>
+  <circle cx="660" cy="310" r="120" fill="#f7e3c6"/>
+  <defs>
+    <radialGradient id="paint0_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(600 450) rotate(90) scale(520 320)">
+      <stop stop-color="#fffdf7"/>
+      <stop offset="1" stop-color="#e8d4bb" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>

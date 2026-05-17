@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="diamond" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fefefe" />
+      <stop offset="24%" stop-color="#f7f1e8" />
+      <stop offset="48%" stop-color="#ded6ce" />
+      <stop offset="100%" stop-color="#ffffff" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="900" rx="90" fill="#faf7f3" />
+  <rect x="40" y="40" width="820" height="820" rx="70" fill="rgba(255,255,255,0.72)" />
+  <polygon points="450,220 620,430 450,740 280,430" fill="url(#diamond)" stroke="#d9c2a3" stroke-width="12" />
+  <path d="M280 430 L450 740 L620 430" stroke="#ffffff55" stroke-width="18" />
+  <path d="M280 430 L450 220 L620 430" stroke="#ffffff5b" stroke-width="18" />
+  <path d="M390 360 L450 220 L510 360" stroke="#ffffffde" stroke-width="12" />
+  <path d="M450 220 L470 450 L450 740" stroke="#ffffffcc" stroke-width="10" />
+  <circle cx="500" cy="300" r="14" fill="#ffffffd5" opacity="0.95" />
+  <circle cx="350" cy="620" r="12" fill="#ffffffd5" opacity="0.85" />
+  <path d="M200 760 Q450 870 700 780" stroke="#d4b88b" stroke-width="26" fill="none" opacity="0.14" />
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#faf6f0" />
+      <stop offset="100%" stop-color="#fcf9f5" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)" />
+  <circle cx="200" cy="180" r="150" fill="#f5d9b3" opacity="0.3" />
+  <circle cx="630" cy="760" r="140" fill="#f3e2ca" opacity="0.25" />
+  <rect x="66" y="262" width="668" height="520" rx="92" fill="rgba(255,255,255,0.7)" stroke="#e4d4bf" stroke-width="2" />
+  <path d="M240 520 C310 420 490 420 560 520 C590 560 590 600 560 640 C520 680 450 710 360 690 C300 675 260 620 240 520 Z" fill="#efd5b6" />
+  <path d="M280 560 C350 500 490 500 540 560 C570 595 570 630 540 660 C500 695 430 710 360 685 C320 670 290 620 280 560 Z" fill="#fff8f2" opacity="0.88" />
+  <path d="M420 430 C470 390 530 390 570 430" stroke="#b08d5f" stroke-width="18" stroke-linecap="round" opacity="0.95" />
+  <path d="M360 520 L500 520" stroke="#c9a87a" stroke-width="16" stroke-linecap="round" opacity="0.9" />
+  <circle cx="320" cy="460" r="14" fill="#fff" opacity="0.9" />
+  <circle cx="520" cy="580" r="16" fill="#fff" opacity="0.92" />
+</svg>

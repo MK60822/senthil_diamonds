@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7f0e9" />
+      <stop offset="38%" stop-color="#fdfaf6" />
+      <stop offset="100%" stop-color="#f2e6d8" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="30%" r="52%">
+      <stop offset="0%" stop-color="#ffe8b2" stop-opacity="0.46" />
+      <stop offset="100%" stop-color="#fff" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="gem" cx="60%" cy="35%" r="20%">
+      <stop offset="0%" stop-color="#d03a3a" />
+      <stop offset="100%" stop-color="#7a2121" />
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)" />
+  <rect x="0" y="0" width="1600" height="900" fill="url(#glow)" opacity="0.36" />
+  <g opacity="0.9">
+    <ellipse cx="840" cy="520" rx="580" ry="260" fill="#fff2df" />
+    <ellipse cx="520" cy="640" rx="380" ry="190" fill="#f7e8d3" />
+  </g>
+  <path d="M820 260 C940 240 1100 330 1090 480 C1080 610 960 700 830 700 C740 700 620 650 580 560 C560 520 560 430 670 340 C740 280 780 270 820 260 Z" fill="url(#gem)" filter="url(#blur)" />
+  <path d="M840 280 C940 270 1060 360 1040 470 C1024 570 940 620 860 620 C760 620 680 560 660 500 C640 450 670 320 740 290 C780 280 810 280 840 280 Z" fill="#f8d5cc" opacity="0.9" />
+  <path d="M644 460 C716 420 764 436 790 520 C812 594 766 640 712 648 C664 654 610 620 586 558 C568 514 592 482 644 460 Z" fill="#f9ece5" opacity="0.92" />
+  <path d="M1080 620 C1180 560 1230 480 1205 410 C1180 330 1120 280 1040 270 C970 262 900 290 860 340 C820 390 806 452 842 512 C880 576 940 620 1080 620 Z" fill="#fff6ed" opacity="0.8" />
+  <rect x="720" y="820" width="680" height="160" rx="80" fill="#fff7ef" opacity="0.78" />
+  <circle cx="420" cy="280" r="110" fill="#fff7ed" opacity="0.7" />
+  <circle cx="1420" cy="120" r="90" fill="#f7e3cc" opacity="0.5" />
+  <circle cx="240" cy="780" r="120" fill="#f2d5b5" opacity="0.18" />
+  <circle cx="1380" cy="760" r="120" fill="#f8e8d5" opacity="0.18" />
+</svg>

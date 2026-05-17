@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="luxbg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#faf5ef" />
+      <stop offset="45%" stop-color="#fffaf4" />
+      <stop offset="100%" stop-color="#f4e6d9" />
+    </linearGradient>
+    <radialGradient id="softglow" cx="30%" cy="35%" r="35%">
+      <stop offset="0%" stop-color="#fff8e6" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#fff8e6" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="marble" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fffaf4" />
+      <stop offset="100%" stop-color="#f5e6d8" />
+    </linearGradient>
+  </defs>
+  <rect width="2400" height="900" fill="url(#luxbg)" />
+  <rect x="0" y="0" width="2400" height="900" fill="url(#softglow)" opacity="0.45" />
+  <g opacity="0.18">
+    <path d="M0 200 C400 270 800 120 1200 220 C1600 320 2000 180 2400 260 L2400 900 L0 900 Z" fill="#fff3e5" />
+    <path d="M0 460 C420 520 860 410 1240 520 C1640 640 2020 520 2400 580 L2400 900 L0 900 Z" fill="#f6eadf" />
+  </g>
+  <g opacity="0.1">
+    <path d="M0 280 C340 320 720 240 1060 300 C1390 360 1760 280 2130 330 C2240 350 2330 310 2400 320 L2400 900 L0 900 Z" fill="#d7b98c" />
+  </g>
+  <circle cx="1800" cy="170" r="175" fill="#fff1d9" opacity="0.52" />
+  <circle cx="420" cy="630" r="220" fill="#f4e0c5" opacity="0.48" />
+  <circle cx="1120" cy="500" r="120" fill="#fff4e3" opacity="0.55" />
+</svg>

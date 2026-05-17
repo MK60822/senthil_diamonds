@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --color-bg: #fbf7f2;
+  --color-surface: rgba(255, 255, 255, 0.74);
+  --color-surface-strong: rgba(255, 255, 255, 0.92);
+  --color-text: #1c1a1a;
+  --color-accent: #b49a6c;
+  --color-muted: #7a6a5a;
+  --layout-max: 1200px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, rgba(180,154,108,0.12), transparent 25%),
+    linear-gradient(180deg, #fbf7f2 0%, #fff8ee 100%);
+  color: var(--color-text);
+  font-family: var(--font-body), system-ui, sans-serif;
+}
+
+::selection {
+  background: rgba(180, 154, 108, 0.25);
+  color: var(--color-text);
+}
+
+.app-shell {
+  min-height: 100vh;
+  position: relative;
+  overflow-x: hidden;
+}
+
+section {
+  position: relative;
+}
+
+.container {
+  width: min(100%, var(--layout-max));
+  margin: 0 auto;
+  padding: 0 1.4rem;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  box-shadow: 0 30px 60px rgba(28, 26, 26, 0.08);
+}
+
+.glow-line {
+  width: 3.5rem;
+  height: 0.15rem;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(180,154,108,1), rgba(236,205,159,0.75));
+}
+
+.gold-text {
+  background: linear-gradient(94deg, #b08d5f, #e4c590 35%, #b49a6c 72%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.shimmer-text {
+  display: inline-block;
+  position: relative;
+  overflow: hidden;
+}
+
+.shimmer-text::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent 0%, rgba(255,255,255,0.8) 50%, transparent 100%);
+  animation: shimmer 2.8s infinite;
+}
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(300%);
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 1rem;
+  }
+}
